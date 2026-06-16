@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!--
+  SYNTHETIC fixture (hand-authored), not a live snapshot.
+  Exercises the out-of-stock path: a price is present but there is NO
+  `span.label-in_stock` element, so the parser should report inStock=false.
+-->
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta property="og:image" content="https://s13emagst.akamaized.net/products/55555/55554999/images/res_demo_oos.jpg?width=450&amp;height=450">
+  <title>Telefon Demo - stoc epuizat - eMAG.ro</title>
+</head>
+<body>
+  <form method="post" action="https://www.emag.ro/newaddtocart" data-product-id="987654321" class="main-product-form">
+    <h1>Telefon Demo, 256GB, 5G, Black</h1>
+
+    <div class="product-highlight product-page-pricing">
+      <div class="product-new-price" data-price="1899" data-test="main-price">
+        1&#46;899 <span>Lei</span>
+      </div>
+    </div>
+
+    <div class="stock-and-genius">
+      <span class="label label-out_of_stock">
+        Stoc epuizat
+      </span>
+    </div>
+  </form>
+</body>
+</html>
