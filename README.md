@@ -1,5 +1,11 @@
 # n8n-nodes-emag
 
+![npm version](https://img.shields.io/npm/v/n8n-nodes-emag.svg)
+![n8n community node](https://img.shields.io/badge/n8n-community%20node-EA4B71.svg)
+![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
+![Tests](https://img.shields.io/badge/tests-15%20passing-brightgreen.svg)
+![eMAG.ro](https://img.shields.io/badge/eMAG.ro-scraper-orange.svg)
+
 Community [n8n](https://n8n.io) nodes for automating [eMAG.ro](https://www.emag.ro),
 Romania's largest online marketplace.
 
